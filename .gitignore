@@ -1,0 +1,16 @@
+# Données personnelles : rien de ce qui est tiré des sessions locales ne doit être commité.
+# Les sorties vont par défaut dans ~/.claude/wrapped/, hors du repo ; ces règles couvrent
+# les rendus ou essais faits par erreur dans le repo.
+/*.html
+wrapped-*.html
+stats*.json
+insights*.json
+anthem*.json
+anthem*.mp3
+music/*.cand*.mp3
+
+# Caches et divers
+.cache/
+node_modules/
+.DS_Store
+.claude/

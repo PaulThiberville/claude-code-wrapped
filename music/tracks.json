@@ -1,0 +1,52 @@
+{
+  "tracks": [
+    {
+      "id": "intro",
+      "title": "Premier prompt",
+      "caption": "cinematic electronic intro, shimmering synth arpeggios slowly building up, airy pads, rising tension and anticipation, soft kick entering, sparkling, instrumental",
+      "bpm": 110,
+      "key": "A minor",
+      "duration": 22
+    },
+    {
+      "id": "hype",
+      "title": "Mode turbo",
+      "caption": "euphoric upbeat dance pop, future bass, punchy four on the floor drums, bright supersaw synth lead, big catchy hook, festival energy, celebratory, instrumental",
+      "bpm": 124,
+      "key": "F major",
+      "duration": 48
+    },
+    {
+      "id": "groove",
+      "title": "Slap & Bash",
+      "caption": "funky nu-disco groove, slap bass, clavinet, wah guitar, tight disco drums, playful and confident, instrumental",
+      "bpm": 114,
+      "key": "E minor",
+      "duration": 44
+    },
+    {
+      "id": "chill",
+      "title": "Commit de minuit",
+      "caption": "lo-fi hip hop, mellow rhodes piano chords, dusty boom bap drums, vinyl crackle, warm bass, late night coding vibe, relaxed, instrumental",
+      "bpm": 84,
+      "key": "D major",
+      "duration": 44
+    },
+    {
+      "id": "quirky",
+      "title": "Interrompu (encore)",
+      "caption": "quirky playful electro swing, bouncy upright bass, muted trumpet stabs, chiptune bleeps, cheeky and humorous, instrumental",
+      "bpm": 128,
+      "key": "G major",
+      "duration": 40
+    },
+    {
+      "id": "finale",
+      "title": "Merge final",
+      "caption": "emotional anthemic indie electronic, soaring synths, big cinematic drums, uplifting piano, triumphant and nostalgic end of year celebration, instrumental",
+      "bpm": 100,
+      "key": "C major",
+      "duration": 60
+    }
+  ]
+}

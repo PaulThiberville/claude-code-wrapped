@@ -1,0 +1,10 @@
+{
+  "name": "code-wrapped",
+  "version": "1.0.0",
+  "description": "Ton année avec Claude Code, façon « Wrapped » : un récap animé généré à partir de tes sessions locales. Rien ne quitte ta machine.",
+  "author": { "name": "Paul Thiberville" },
+  "homepage": "https://github.com/PaulThiberville/claude-code-wrapped",
+  "repository": "https://github.com/PaulThiberville/claude-code-wrapped",
+  "license": "MIT",
+  "keywords": ["wrapped", "stats", "recap", "fun"]
+}

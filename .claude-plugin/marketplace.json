@@ -1,0 +1,14 @@
+{
+  "name": "code-wrapped",
+  "description": "Récap annuel façon « Wrapped » de tes sessions Claude Code.",
+  "owner": {
+    "name": "Paul Thiberville"
+  },
+  "plugins": [
+    {
+      "name": "code-wrapped",
+      "source": "./",
+      "description": "Ton année avec Claude Code, façon « Wrapped », générée à partir de tes sessions locales."
+    }
+  ]
+}
